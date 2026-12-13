@@ -337,6 +337,7 @@ cc_defaults {
 
 cc_library {
     name: "libncurses",
+    recovery_available: true,
     defaults: ["libncurses_defaults"],
     required: [
         "libncurses-terminfo-a",

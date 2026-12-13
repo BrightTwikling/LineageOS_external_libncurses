@@ -97,6 +97,48 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "twrp-terminfo-a",
+    srcs: ["lib/terminfo/a/*"],
+    sub_dir: "terminfo/a",
+    recovery: true,
+}
+
+prebuilt_etc {
+    name: "twrp-terminfo-d",
+    srcs: ["lib/terminfo/d/*"],
+    sub_dir: "terminfo/d",
+    recovery: true,
+}
+
+prebuilt_etc {
+    name: "twrp-terminfo-l",
+    srcs: ["lib/terminfo/l/*"],
+    sub_dir: "terminfo/l",
+    recovery: true,
+}
+
+prebuilt_etc {
+    name: "twrp-terminfo-s",
+    srcs: ["lib/terminfo/s/*"],
+    sub_dir: "terminfo/s",
+    recovery: true,
+}
+
+prebuilt_etc {
+    name: "twrp-terminfo-t",
+    srcs: ["lib/terminfo/t/*"],
+    sub_dir: "terminfo/t",
+    recovery: true,
+}
+
+prebuilt_etc {
+    name: "twrp-terminfo-v",
+    srcs: ["lib/terminfo/v/*"],
+    sub_dir: "terminfo/v",
+    recovery: true,
+}
+
+prebuilt_etc {
     name: "libncurses-terminfo-x-xterm_recovery",
     srcs: ["lib/terminfo/x/xterm*"],
     sub_dir: "terminfo/x",
@@ -319,6 +361,12 @@ cc_library {
     name: "libncurses_recovery",
     defaults: ["libncurses_defaults"],
     required: [
+        "twrp-terminfo-a",
+        "twrp-terminfo-d",
+        "twrp-terminfo-l",
+        "twrp-terminfo-s",
+        "twrp-terminfo-t",
+        "twrp-terminfo-v",
         "libncurses-terminfo-x-xterm_recovery",
     ],
     recovery: true,
